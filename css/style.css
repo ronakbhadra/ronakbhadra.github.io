@@ -47,6 +47,8 @@ header p {
    ========================= */
 
 nav {
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 20px;
     display: flex;
     gap: 28px;
 
