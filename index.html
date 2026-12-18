@@ -17,11 +17,12 @@
     try { if (localStorage.getItem('rb-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
     document.documentElement.classList.add('js');
   </script>
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <script defer src="site.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M3.4 1.5h17.2a1.9 1.9 0 0 1 1.9 1.9v17.2a1.9 1.9 0 0 1-1.9 1.9H3.4a1.9 1.9 0 0 1-1.9-1.9V3.4a1.9 1.9 0 0 1 1.9-1.9ZM4.7 9.4h3v10h-3ZM6.2 4.45a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 1 0 0-3.5ZM10 9.4h2.9v1.36h.05a3.3 3.3 0 0 1 3-1.62c3.1 0 3.7 2.03 3.7 4.65v5.61h-3.08v-5c0-1.2-.03-2.64-1.64-2.64-1.63 0-1.86 1.26-1.86 2.56v5.08H10Z"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.25"/><path d="m3.5 6.5 8.5 6.6 8.5-6.6"/></symbol>
     <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.1a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.33-3.78-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.01-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.27.94.1-.72.4-1.22.72-1.5-2.49-.28-5.11-1.24-5.11-5.54 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.9 10.9 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.97.73.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.26-5.13 5.54.41.35.77 1.03.77 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1.1Z"/></symbol>
     <symbol id="library" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM10 4h3v16h-3zm5.3 1.2 3.2-1L23 19l-3.3 1zM3 8h4M10 16h3"/></symbol>
@@ -67,6 +68,7 @@
           <div class="links">
             <a class="button primary" href="mailto:ronakb@cse.iitk.ac.in"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email me</a>
             <a class="button" href="https://github.com/ronakbhadra"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a class="button" href="https://in.linkedin.com/in/ronak-bhadra-5b9ab7137" rel="me"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
             <a class="button" href="https://dblp.org/pid/388/1543.html"><svg class="icon" aria-hidden="true"><use href="#library"/></svg>dblp</a>
           </div>
         </div>
