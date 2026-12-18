@@ -1,60 +1,289 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ronak Bhadra</title>
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ronak Bhadra | Theoretical Computer Science · IIT Kanpur</title>
+  <meta name="description" content="Ronak Bhadra, PhD student at IIT Kanpur. Research on space complexity, graph reachability, and algorithms for directed graphs. Publications and working drafts.">
+  <link rel="canonical" href="https://ronakbhadra.github.io/">
+  <meta property="og:title" content="Ronak Bhadra · IIT Kanpur">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ronakbhadra.github.io/">
+  <meta property="og:description" content="Research in computational complexity and space-efficient graph algorithms.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="fonts/Fraunces_400Regular.woff" crossorigin>
+  <link rel="preload" as="font" type="font/woff" href="fonts/Inter_400Regular.woff" crossorigin>
+  <script>
+    try { if (localStorage.getItem('rb-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="site.js"></script>
 </head>
-
 <body>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <header>
-        <h1>Ronak Bhadra</h1>
-
-        <p>
-            PhD Student<br>
-            Department of Computer Science and Engineering<br>
-            Indian Institute of Technology Kanpur
-        </p>
-    </header>
-
-   <main>
-<section>
-<h2>Welcome</h2>
-
-<p>
-I am a PhD student in the Department of Computer Science and Engineering at
-the Indian Institute of Technology Kanpur. My research interests include
-computational complexity theory, graph algorithms, parameterized complexity,
-and space-bounded computation.
-</p>
-
-<p>
-This website contains information about my research, publications,
-teaching, and academic activities.
-</p>
-</section>
-</main>
-
-    <footer>
-        <p>
-            © 2026 Ronak Bhadra
-        </p>
-    </footer>
-
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.25"/><path d="m3.5 6.5 8.5 6.6 8.5-6.6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.1a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.33-3.78-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.01-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.27.94.1-.72.4-1.22.72-1.5-2.49-.28-5.11-1.24-5.11-5.54 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.9 10.9 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.97.73.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.26-5.13 5.54.41.35.77 1.03.77 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1.1Z"/></symbol>
+    <symbol id="library" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM10 4h3v16h-3zm5.3 1.2 3.2-1L23 19l-3.3 1zM3 8h4M10 16h3"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M10 6H3v8h6c0 3-2.2 4.5-5 5M21 6h-7v8h6c0 3-2.2 4.5-5 5"/><path d="M10 6v7m11-7v7"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2.5h-8a1.5 1.5 0 0 0-1.5 1.5v16a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 20V9z"/><path d="M13 3v6h6M8 13h8m-8 4h6"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14.4A9.2 9.2 0 0 1 9.6 3.2a9.1 9.1 0 1 0 11.2 11.2Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1.5v3m0 15v3M1.5 12h3m15 0h3M4.5 4.5l2 2m11 11 2 2m0-15-2 2m-11 11-2 2"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap head">
+      <a class="brand" href="#about" aria-label="Ronak Bhadra, home"><img src="mark.svg" width="36" height="36" alt="">Ronak Bhadra</a>
+      <nav aria-label="Main" id="navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#drafts">Research drafts</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button type="button" class="icon-button theme" aria-label="Switch to dark mode">
+          <svg class="icon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <button type="button" class="icon-button menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">
+          <svg class="icon" aria-hidden="true"><use href="#menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section id="about" aria-labelledby="name">
+      <div class="wrap intro">
+        <div class="bio">
+          <p class="kicker">Theoretical computer science</p>
+          <h1 id="name">Ronak Bhadra</h1>
+          <p>I’m a PhD student in the Department of Computer Science and Engineering at <a href="https://www.cse.iitk.ac.in/">IIT&nbsp;Kanpur</a>, advised by <a href="https://www.cse.iitk.ac.in/users/rtewari/">Prof. Raghunath Tewari</a>.</p>
+          <p>I study how much memory algorithms need to solve graph problems. My research focuses on directed reachability, unambiguous computation and parameterized complexity.</p>
+          <div class="links">
+            <a class="button primary" href="mailto:ronakb@cse.iitk.ac.in"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email me</a>
+            <a class="button" href="https://github.com/ronakbhadra"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+            <a class="button" href="https://dblp.org/pid/388/1543.html"><svg class="icon" aria-hidden="true"><use href="#library"/></svg>dblp</a>
+          </div>
+        </div>
+        <div class="illustration">
+          <svg class="graph" viewBox="0 0 560 492" role="img" aria-labelledby="graph-title graph-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="graph-title">Reachability in a layered graph</title>
+            <desc id="graph-desc">A highlighted path from s on the bottom layer passes through the middle layer to reach t on the top layer.</desc>
+            <defs>
+              <linearGradient id="surface" x1=".25" y1="0" x2=".7" y2="1">
+                <stop stop-color="var(--plate)" stop-opacity=".78"/>
+                <stop offset="1" stop-color="var(--edge)" stop-opacity=".95"/>
+              </linearGradient>
+              <radialGradient id="mist"><stop stop-color="var(--wire)" stop-opacity=".16"/><stop offset="1" stop-color="var(--wire)" stop-opacity="0"/></radialGradient>
+              <g id="plane">
+                <path d="M30 119 280 220 530 119v4L280 224 30 123Z" fill="var(--rim)" stroke="var(--rim)" stroke-linejoin="round"/>
+                <path d="M30 119 280 18 530 119 280 220Z" stroke="var(--rim)" stroke-width="1.3" stroke-linejoin="round" fill="url(#surface)"/>
+            <path d="M45.625 112.6875l250 101M514.375 112.6875l-250 101M61.25 106.375l250 101M498.75 106.375l-250 101M76.875 100.0625l250 101M483.125 100.0625l-250 101M92.5 93.75l250 101M467.5 93.75l-250 101M108.125 87.4375l250 101M451.875 87.4375l-250 101M123.75 81.125l250 101M436.25 81.125l-250 101M139.375 74.8125l250 101M420.625 74.8125l-250 101M155.0 68.5l250 101M405.0 68.5l-250 101M170.625 62.1875l250 101M389.375 62.1875l-250 101M186.25 55.875l250 101M373.75 55.875l-250 101M201.875 49.5625l250 101M358.125 49.5625l-250 101M217.5 43.25l250 101M342.5 43.25l-250 101M233.125 36.9375l250 101M326.875 36.9375l-250 101M248.75 30.625l250 101M311.25 30.625l-250 101M264.375 24.3125l250 101M295.625 24.3125l-250 101" stroke="var(--rim)" opacity=".45" stroke-width=".65" fill="none"/>
+            </g>
+              <circle id="vertex" r="5.9" fill="var(--node)" stroke="var(--plate)" stroke-width="1.5"/>
+              <circle id="hub" r="7" fill="var(--route)" stroke="var(--plate)" stroke-width="2"/>
+              <g id="end">
+                <circle r="15.5" fill="var(--route)" opacity=".14"/>
+                <circle r="10.5" fill="var(--plate)" stroke="var(--route)" stroke-width="1.5"/>
+                <circle r="7.2" fill="var(--route)"/>
+              </g>
+            </defs>
+            <ellipse cx="280" cy="409" rx="238" ry="82" fill="url(#mist)"/>
+            <path class="construction" d="M30 119v246M530 119v246M280 18v244M280 219v246M5 109l25 10m500 0 25 10M5 374l25-10m500 0 25-10M280 2v16m0 448v17"/>
+            <path class="crosses" d="M24 48h12m-6-6v12M524 48h12m-6-6v12M24 431h12m-6-6v12M524 431h12m-6-6v12"/>
+            <g class="lower" transform="translate(0 244)"><use href="#plane"/>
+            <path class="edges" d="M89,119 184,82 275,51 381,85 466,115 385,153 286,189 185,153ZM89 119L196 117M184 82L196 117M196 117L185 153M184 82L293 119M275 51L293 119M293 119L381 85M196 117L293 119M293 119L359 116M381 85L359 116M359 116L466 115M359 116L385 153M293 119L385 153M293 119L286 189M185 153L293 119"/>
+            <use href="#vertex" x="184" y="82"/>
+            <use href="#vertex" x="275" y="51"/>
+            <use href="#vertex" x="381" y="85"/>
+            <use href="#vertex" x="466" y="115"/>
+            <use href="#vertex" x="385" y="153"/>
+            <use href="#vertex" x="286" y="189"/>
+            <use href="#vertex" x="196" y="117"/>
+            <use href="#vertex" x="359" y="116"/>
+            </g>
+            <g class="middle" transform="translate(0 122)"><use href="#plane"/>
+            <path class="edges" d="M91,119 166,87 271,47 372,83 466,115 375,152 276,189 185,153ZM91 119L205 112M205 112L166 87M205 112L271 47M205 112L185 153M293 119L205 112M293 119L271 47M271 47L344 95M344 95L293 119M344 95L372 83M344 95L466 115M293 119L466 115M293 119L375 152M293 119L276 189M293 119L185 153"/>
+            <use href="#vertex" x="91" y="119"/>
+            <use href="#vertex" x="166" y="87"/>
+            <use href="#vertex" x="271" y="47"/>
+            <use href="#vertex" x="372" y="83"/>
+            <use href="#vertex" x="466" y="115"/>
+            <use href="#vertex" x="375" y="152"/>
+            <use href="#vertex" x="276" y="189"/>
+            <use href="#vertex" x="205" y="112"/>
+            <use href="#vertex" x="344" y="95"/>
+            </g>
+            <g class="upper" transform="translate(0 0)"><use href="#plane"/>
+            <path class="edges" d="M92,119 174,87 274,49 385,79 469,119 374,154 281,190 185,153ZM92 119L185 153M92 119L214 87M174 87L214 87M214 87L274 49M214 87L185 153M214 87L284 117M274 49L284 117M284 117L385 79M284 117L378 114M378 114L385 79M378 114L469 119M378 114L374 154M374 154L284 117M281 190L284 117M185 153L284 117"/>
+            <use href="#vertex" x="92" y="119"/>
+            <use href="#vertex" x="174" y="87"/>
+            <use href="#vertex" x="274" y="49"/>
+            <use href="#vertex" x="469" y="119"/>
+            <use href="#vertex" x="374" y="154"/>
+            <use href="#vertex" x="281" y="190"/>
+            <use href="#vertex" x="214" y="87"/>
+            <use href="#vertex" x="378" y="114"/>
+            </g>
+            <path class="construction" d="M92 119 91 241 89 363M469 119l-3 118v122M281 190 276 311 286 433M375 154v120l10 123"/>
+            <path class="trace" pathLength="1" d="M89 363 185 397 293 363V241L185 275V153L284 117 385 79"/>
+            <g class="route-points">
+              <use href="#end" x="89" y="363"/><use href="#hub" x="185" y="397"/>
+              <use href="#hub" x="293" y="363"/><use href="#hub" x="293" y="241"/>
+              <use href="#hub" x="185" y="275"/><use href="#hub" x="185" y="153"/>
+              <use href="#hub" x="284" y="117"/><use href="#end" x="385" y="79"/>
+            </g>
+            <g class="labels"><text x="57" y="404">s</text><text x="393" y="58">t</text></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section id="publications" class="section" aria-labelledby="pub-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="pub-heading">Selected publications</h2>
+          <div class="filters" role="group" aria-label="Filter publications">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="conference" aria-pressed="false">Conferences</button>
+            <button type="button" data-filter="journal" aria-pressed="false">Journals</button>
+          </div>
+        </div>
+        <p id="filter-status" class="sr" role="status"></p>
+        <ul class="papers">
+          <li class="publication" data-kind="conference">
+            <span class="venue">MFCS 2026</span>
+            <div class="record">
+              <h3><a href="https://doi.org/10.4230/LIPIcs.MFCS.2026.73">Parameterizing the Complexity of Finding Long Paths in DAGs</a></h3>
+              <p>Ronak Bhadra, Saurya Singh, Raghunath Tewari</p>
+            </div>
+            <div class="actions">
+              <a href="https://doi.org/10.4230/LIPIcs.MFCS.2026.73" aria-label="Read Parameterizing the Complexity of Finding Long Paths in DAGs"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" aria-label="Cite Parameterizing the Complexity of Finding Long Paths in DAGs" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button>
+            </div>
+            <template>@inproceedings{BhadraSinghTewari2026LongPaths,
+  author    = {Ronak Bhadra and Saurya Singh and Raghunath Tewari},
+  title     = {Parameterizing the Complexity of Finding Long Paths in {DAGs}},
+  booktitle = {51st International Symposium on Mathematical Foundations of Computer Science (MFCS 2026)},
+  series    = {Leibniz International Proceedings in Informatics (LIPIcs)},
+  volume    = {386},
+  pages     = {73:1--73:16},
+  year      = {2026},
+  publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
+  doi       = {10.4230/LIPIcs.MFCS.2026.73}
+}</template>
+          </li>
+          <li class="publication" data-kind="journal">
+            <span class="venue">IPL 2026</span>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1016/j.ipl.2025.106611">Reachability in graphs having linear 2-arboricity two is NL-hard</a></h3>
+              <p>Ronak Bhadra, Raghunath Tewari</p>
+            </div>
+            <div class="actions">
+              <a href="https://doi.org/10.1016/j.ipl.2025.106611" aria-label="Read Reachability in graphs having linear 2-arboricity two is NL-hard"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" aria-label="Cite Reachability in graphs having linear 2-arboricity two is NL-hard" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button>
+            </div>
+            <template>@article{BhadraTewari2026Arboricity,
+  author  = {Ronak Bhadra and Raghunath Tewari},
+  title   = {Reachability in graphs having linear 2-arboricity two is {NL}-hard},
+  journal = {Information Processing Letters},
+  volume  = {192},
+  pages   = {106611},
+  year    = {2026},
+  doi     = {10.1016/j.ipl.2025.106611}
+}</template>
+          </li>
+          <li class="publication" data-kind="conference">
+            <span class="venue">FCT 2025</span>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1007/978-3-032-04700-7_5">Inductive Tracing and the Complexity of Finding Hamiltonian Path in DAGs</a></h3>
+              <p>Ronak Bhadra, Raghunath Tewari</p>
+            </div>
+            <div class="actions">
+              <a href="https://doi.org/10.1007/978-3-032-04700-7_5" aria-label="Read Inductive Tracing and the Complexity of Finding Hamiltonian Path in DAGs"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" aria-label="Cite Inductive Tracing and the Complexity of Finding Hamiltonian Path in DAGs" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button>
+            </div>
+            <template>@inproceedings{BhadraTewari2025Tracing,
+  author    = {Ronak Bhadra and Raghunath Tewari},
+  title     = {Inductive Tracing and the Complexity of Finding Hamiltonian Path in {DAGs}},
+  booktitle = {Fundamentals of Computation Theory (FCT 2025)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {16106},
+  pages     = {57--67},
+  publisher = {Springer},
+  year      = {2025},
+  doi       = {10.1007/978-3-032-04700-7_5}
+}</template>
+          </li>
+          <li class="publication" data-kind="conference">
+            <span class="venue">LAGOS 2025</span>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1016/j.procs.2025.10.277">Trading Determinism for Time: The k-Reach Problem</a></h3>
+              <p>Ronak Bhadra, Raghunath Tewari</p>
+            </div>
+            <div class="actions">
+              <a href="https://doi.org/10.1016/j.procs.2025.10.277" aria-label="Read Trading Determinism for Time: The k-Reach Problem"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" aria-label="Cite Trading Determinism for Time: The k-Reach Problem" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button>
+            </div>
+            <template>@article{BhadraTewari2025KReach,
+  author  = {Ronak Bhadra and Raghunath Tewari},
+  title   = {Trading Determinism for Time: The {k-Reach} Problem},
+  journal = {Procedia Computer Science},
+  volume  = {273},
+  pages   = {30--37},
+  year    = {2025},
+  note    = {XIII Latin-American Algorithms, Graphs and Optimization Symposium (LAGOS 2025)},
+  doi     = {10.1016/j.procs.2025.10.277}
+}</template>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section id="drafts" class="section" aria-labelledby="drafts-heading">
+      <div class="wrap draft-grid">
+        <div>
+          <h2 id="drafts-heading">Research drafts</h2>
+          <p>These four manuscripts explore proposed space bounds for reachability in planar graphs. The drafts were prepared with assistance from OpenAI’s ChatGPT and have not been peer reviewed.</p>
+          <p>I welcome questions, corrections and counterexamples by <a href="mailto:ronakb@cse.iitk.ac.in">email</a> or on <a href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs/issues">GitHub&nbsp;Issues</a>.</p>
+          <a class="button" href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>Research repository</a>
+        </div>
+        <div class="draft-list">
+          <h3>Directed planar graphs</h3>
+          <a href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs/blob/main/planar_reachability_11.pdf"><span class="num">1.1</span><span>Polynomial-time reachability and distance in <span class="math">O(n<sup>ε</sup>)</span> space</span><span class="pdf">PDF</span></a>
+          <a href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs/blob/main/planar_reachability_12.pdf"><span class="num">1.2</span><span>Reachability in <span class="math">O(log² n / log log n)</span> space</span><span class="pdf">PDF</span></a>
+          <h3>Planar directed acyclic graphs</h3>
+          <a href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs/blob/main/planar_dag_reachability_21.pdf"><span class="num">2.1</span><span>Polynomial-time reachability in <span class="math">O((log n)<sup>1+ε</sup>)</span> space</span><span class="pdf">PDF</span></a>
+          <a href="https://github.com/ronakbhadra/New-Space-Complexity-Upper-bounds-for-Reachability-in-Planar-Graphs/blob/main/planar_dag_reachability_22.pdf"><span class="num">2.2</span><span>Reachability in near-logarithmic space</span><span class="pdf">PDF</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="wrap contact-line">
+        <div>
+          <h2 id="contact-heading">Contact</h2>
+          <address>Department of Computer Science and Engineering<br>Indian Institute of Technology Kanpur, India</address>
+        </div>
+        <div class="contact-link">
+          <a href="mailto:ronakb@cse.iitk.ac.in"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>ronakb@cse.iitk.ac.in</a>
+          <button class="icon-button copy-email" aria-label="Copy email address" title="Copy email address" type="button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+          <span class="feedback" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Ronak Bhadra</span><a href="#about">Back to top</a></div></footer>
+  <dialog aria-labelledby="cite-heading" id="citation">
+    <div class="dialog-head">
+      <h2 id="cite-heading">BibTeX citation</h2>
+      <button class="icon-button close" type="button" aria-label="Close citation" autofocus><svg class="icon" aria-hidden="true"><use href="#x"/></svg></button>
+    </div>
+    <pre tabindex="0"><code></code></pre>
+    <div class="links">
+      <button type="button" class="button primary copy-citation"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button>
+      <a class="button download" download>Save .bib</a>
+    </div>
+    <div class="notice" role="status"></div>
+  </dialog>
 </body>
-
 </html>
