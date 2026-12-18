@@ -17,7 +17,7 @@
     try { if (localStorage.getItem('rb-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
     document.documentElement.classList.add('js');
   </script>
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <script defer src="site.js"></script>
 </head>
 <body>
@@ -26,6 +26,7 @@
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.25"/><path d="m3.5 6.5 8.5 6.6 8.5-6.6"/></symbol>
     <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.1a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.33-3.78-1.33-.5-1.3-1.24-1.64-1.24-1.64-1.01-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.63 1.22 3.27.94.1-.72.4-1.22.72-1.5-2.49-.28-5.11-1.24-5.11-5.54 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.9 10.9 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.97.73.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.26-5.13 5.54.41.35.77 1.03.77 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1.1Z"/></symbol>
     <symbol id="library" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM10 4h3v16h-3zm5.3 1.2 3.2-1L23 19l-3.3 1zM3 8h4M10 16h3"/></symbol>
+    <symbol id="scholar" viewBox="0 0 24 24"><path d="m1.5 8.5 10.5-5 10.5 5-10.5 5zM5 10.25v6.25q7 5.8 14 0v-6.25M22.5 8.5V16"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
     <symbol id="quote" viewBox="0 0 24 24"><path d="M10 6H3v8h6c0 3-2.2 4.5-5 5M21 6h-7v8h6c0 3-2.2 4.5-5 5"/><path d="M10 6v7m11-7v7"/></symbol>
     <symbol id="file" viewBox="0 0 24 24"><path d="M13.5 2.5h-8a1.5 1.5 0 0 0-1.5 1.5v16a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 20V9z"/><path d="M13 3v6h6M8 13h8m-8 4h6"/></symbol>
@@ -70,6 +71,7 @@
             <a class="button" href="https://github.com/ronakbhadra"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
             <a class="button" href="https://in.linkedin.com/in/ronak-bhadra-5b9ab7137" rel="me"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
             <a class="button" href="https://dblp.org/pid/388/1543.html"><svg class="icon" aria-hidden="true"><use href="#library"/></svg>dblp</a>
+            <a class="button scholar" href="https://scholar.google.com/citations?user=-m-L3fsAAAAJ&amp;hl=en" rel="me"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg>Google Scholar</a>
           </div>
         </div>
         <div class="illustration">
@@ -240,6 +242,26 @@
   year    = {2025},
   note    = {XIII Latin-American Algorithms, Graphs and Optimization Symposium (LAGOS 2025)},
   doi     = {10.1016/j.procs.2025.10.277}
+}</template>
+          </li>
+          <li class="publication" data-kind="conference">
+            <span class="venue">ASPCON 2018</span>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1109/ASPCON.2018.8748471">Applied Machine Learning for Bearing Fault Prognostics</a></h3>
+              <p>Ronak Bhadra, Siddharth Dutta, Akash Kedia, Satyam Gupta, Parth Sarathi Panigrahy, Paramita Chattopadhyay</p>
+            </div>
+            <div class="actions">
+              <a href="https://doi.org/10.1109/ASPCON.2018.8748471" aria-label="Read Applied Machine Learning for Bearing Fault Prognostics"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Paper</a>
+              <button type="button" aria-label="Cite Applied Machine Learning for Bearing Fault Prognostics" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite</button>
+            </div>
+            <template>@inproceedings{BhadraEtAl2018Bearing,
+  author    = {Ronak Bhadra and Siddharth Dutta and Akash Kedia and Satyam Gupta and Parth Sarathi Panigrahy and Paramita Chattopadhyay},
+  title     = {Applied Machine Learning for Bearing Fault Prognostics},
+  booktitle = {2018 IEEE Applied Signal Processing Conference (ASPCON)},
+  pages     = {158--162},
+  publisher = {IEEE},
+  year      = {2018},
+  doi       = {10.1109/ASPCON.2018.8748471}
 }</template>
           </li>
         </ul>
