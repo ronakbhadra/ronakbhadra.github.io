@@ -58,10 +58,19 @@ nav a[aria-current]::after{content:"";position:absolute;inset:auto 0 3px;height:
 /* The diagram remains readable with scripts and animation disabled. */
 #about{background:linear-gradient(110deg,var(--paper) 2%,var(--wash) 95%);border-bottom:1px solid var(--line);overflow:hidden}
 .intro{display:grid;align-items:center;grid-template-columns:1.08fr 1fr;gap:2.65rem;padding-block:clamp(3rem,4.2vw,4.35rem)}
-.bio{position:relative;z-index:1;max-width:35.3rem}
+.bio{position:relative;z-index:1;max-width:35.3rem;container-type:inline-size}
+.identity{display:grid;grid-template-columns:23% 1fr;align-items:center;column-gap:4.5%;row-gap:.65rem;margin-bottom:1.65rem}
+.portrait{grid-row:1/3;display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 24%;padding-inline:1.45cqi;border-radius:50%;border:1px solid var(--outline);box-shadow:0 3px 15px #16346512;background:white}
+.identity .kicker{align-self:end}
 .bio .kicker{display:flex;align-items:center;gap:.76rem;color:var(--blue);font-size:.8rem;font-weight:700;line-height:1.4;letter-spacing:.14em;text-transform:uppercase}
 .kicker:before{content:"";width:2rem;height:2px;background:currentColor}
-h1{font-size:clamp(3.55rem,6.18vw,5.35rem);margin:1.05rem 0 1.3rem;letter-spacing:-.059em;line-height:1.07}
+h1{align-self:start;font-size:4.8vw;font-size:clamp(1.75rem,11.5cqi,4.1rem);letter-spacing:-.052em;line-height:1.07}
+@container (max-width: 28rem){
+  .identity{grid-template-columns:24% 1fr;row-gap:1.1rem;margin-bottom:1.2rem}
+  .identity .kicker{grid-column:1/-1;grid-row:1}
+  .portrait{grid-row:2}
+  h1{align-self:center;font-size:11.2cqi}
+}
 .bio p{font-size:clamp(1.06rem,1.35vw,1.17rem);letter-spacing:-.015em;line-height:1.72;text-wrap:pretty}
 .bio p+p{margin-top:.86rem}
 .bio a:not(.button),.draft-grid p a{text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--blue) 34%,transparent);text-underline-offset:.16em}
@@ -147,7 +156,6 @@ footer a{color:inherit}
   .head{gap:1rem}
   nav{gap:1rem;font-size:.91rem}
   .controls{padding-left:.5rem}
-  h1{font-size:6.75vw}
   .bio p{font-size:1.01rem}
   .bio .kicker{font-size:.75rem}
   .links{gap:.62rem}
@@ -168,7 +176,6 @@ footer a{color:inherit}
   html:not(.js) .head{height:auto;flex-direction:column;gap:0;padding:.85rem 0 .2rem}
   html:not(.js) nav{align-self:flex-start;gap:.75rem;flex-wrap:wrap;font-size:.84rem}
   .intro{grid-template-columns:100%;gap:2rem;padding-block:3rem 1rem}
-  h1{font-size:clamp(2.3rem,12.4vw,4.4rem);margin:.95rem 0 1.15rem}
   .bio p{font-size:1.03rem}
   .bio .kicker{font-size:.725rem;gap:.5rem;letter-spacing:.11em}
   .kicker:before{width:1.6rem}
