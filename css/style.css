@@ -127,7 +127,7 @@ dialog pre{font-size:.9rem;line-height:1.6;background:var(--wash);white-space:pr
 dialog .links{margin-top:1rem}
 .notice,.feedback{font-size:.9rem;color:var(--blue)}
 .notice:not(:empty){margin-top:.8rem}
-/* Drafts and contact */
+/* Research drafts */
 #drafts{background:var(--wash);border-block:1px solid var(--line)}
 .draft-grid{display:grid;grid-template-columns: .84fr 1.2fr;gap:8%}
 .draft-grid p{margin-top:1rem;line-height:1.75}
@@ -140,6 +140,18 @@ dialog .links{margin-top:1rem}
 .num{font: .92rem/1.5 ui-monospace,monospace;color:var(--muted)}
 .pdf{text-align:right}
 .math{font-family:Georgia,serif;white-space:nowrap;font-size:1.03em}
+/* Education */
+#education{border-bottom:1px solid var(--line)}
+.education-grid{display:grid;grid-template-columns:23% 1fr;gap:1.75rem}
+.studies{list-style:none;padding:0}
+.studies li{position:relative;display:grid;grid-template-columns:7rem 1fr;gap:1rem;padding-left:1.65rem;align-items:baseline}
+.studies li:not(:last-child){padding-bottom:2rem}
+.studies li:not(:last-child)::before{content:"";position:absolute;top:.8rem;bottom:-.8rem;left:.33rem;width:1px;background:var(--rim)}
+.studies li::after{content:"";position:absolute;left:0;top:.47rem;width:.66rem;height:.66rem;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--tint)}
+.years{font-size:.89rem;font-weight:700;color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+.studies .record p{margin-top:.28rem;text-wrap:pretty}
+.studies .record p:first-of-type{color:var(--body)}
+/* Contact */
 .contact-line address{margin-top:1rem;font-style:normal}
 .contact-link{gap:.5rem;position:relative}
 .contact-link a{gap:.65rem;font-size:1.08rem}
@@ -171,6 +183,7 @@ footer a{color:inherit}
   .publication{grid-template-columns:6.5rem 1fr;row-gap:.25rem;padding:1.4rem 0 1rem}
   .actions{grid-column:2;gap:1.5rem}
   .draft-grid{grid-template-columns:1fr;gap:2.5rem}
+  .education-grid{grid-template-columns:1fr}
 }
 @media(max-width:760px){
   :root{--header:4.25rem}
@@ -201,6 +214,7 @@ footer a{color:inherit}
   .record h3{font-size:1.11rem}
   .record p{font-size:.92rem;margin-top:.35rem}
   .draft-list a{grid-template-columns:1.7rem 1fr 2rem}
+  .studies li{grid-template-columns:1fr;gap:.35rem;padding-left:1.45rem}
   .contact-link a{font-size:1rem}
   .contact-line{padding-bottom:1rem}
   footer .wrap{font-size:.84rem}
